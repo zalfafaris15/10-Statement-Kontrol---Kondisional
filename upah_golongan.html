@@ -1,0 +1,36 @@
+<html>
+<head>
+    <title>Perhitungan Upah Berdasarkan Golongan</title>
+</head>
+<body>
+
+<h1>Hitung Upah Karyawan Berdasarkan Golongan</h1>
+
+<form method="post" action="upah_golongan_proses.php">
+    <table cellpadding="5">
+        <tr>
+            <td>Golongan Karyawan</td>
+            <td>:</td>
+            <td>
+                <select name="golongan" required>
+                    <option value="">-- Pilih Golongan --</option>
+                    <option value="A">Golongan A</option>
+                    <option value="B">Golongan B</option>
+                    <option value="C">Golongan C</option>
+                    <option value="D">Golongan D</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Jumlah Jam Kerja (Mingguan)</td>
+            <td>:</td>
+            <td><input type="text" name="jam_kerja" required></td>
+        </tr>
+        <tr>
+            <td colspan="3"><input type="submit" value="Hitung Upah"></td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
